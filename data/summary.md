@@ -1,4 +1,4 @@
-# Framework monitor, as of 2026-12-01
+# Framework monitor, as of 2026-12-02
 
 > Not investment advice. Priors and likelihood ratios are still the PRD placeholders; indicator weights and directions are first-pass defaults.
 
@@ -6,11 +6,11 @@
 
 | Scenario | Now | 1 week ago | 4 weeks ago | Confirmed prior | LR multiplier |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| base: Base | **12.3%** | 11.8% | 27.6% | 45.0% | 0.26 |
-| A: Orderly AI de-rating | **64.2%** | 63.0% | 25.7% | 25.0% | 8.32 |
-| B: AI capex bust | **10.9%** | 10.8% | 10.8% | 12.0% | 2.50 |
-| C: AI credit event | **6.7%** | 6.6% | 8.8% | 8.0% | 2.24 |
-| D: Stagflation | **5.8%** | 7.8% | 27.2% | 10.0% | 1.35 |
+| base: Base | **16.0%** | 12.3% | 27.6% | 45.0% | 0.43 |
+| A: Orderly AI de-rating | **62.7%** | 64.2% | 25.7% | 25.0% | 6.40 |
+| B: AI capex bust | **10.7%** | 10.9% | 10.8% | 12.0% | 1.92 |
+| C: AI credit event | **4.8%** | 6.7% | 8.8% | 8.0% | 1.12 |
+| D: Stagflation | **5.8%** | 5.8% | 27.2% | 10.0% | 1.04 |
 
 ## Regime
 
@@ -20,7 +20,6 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 
 ## Active signposts
 
-- **Vol inversion** (volatility): `vix_term > 1.0`
 - **Real yield squeeze** (rates): `real_10y > 2.5`
 - **Chips lead down** (ai_fundamentals): `pct_change(smh_spy_ratio, 60) < -0.15`
 - **Laggards decouple** (flows): `pct_change(inda_qqq_ratio, 60) > 0.10 and hy_oas < 4.0`
@@ -29,13 +28,13 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 
 | Layer | Row | Score | vs 1w | Confidence | Fresh | Agree | Signals | Override |
 | --- | --- | ---: | :---: | ---: | ---: | ---: | ---: | --- |
-| 1 | us_liquidity | **+0.08** | ↓ | 0.49 | 0.85 | +0.58 | 9 |  |
-| 1 | rates_debt | **-0.48** | → | 0.22 | 1.00 | +0.22 | 15 |  |
+| 1 | us_liquidity | **-0.03** | → | 0.46 | 0.85 | +0.54 | 9 |  |
+| 1 | rates_debt | **-0.47** | → | 0.23 | 1.00 | +0.23 | 15 |  |
 | 1 | global_liquidity_inflation | **+0.24** | → | 0.46 | 1.00 | +0.46 | 11 |  |
-| 2 | ai_stack | **+0.79** | → | 0.73 | 1.00 | +0.73 | 2 |  |
-| 2 | ai_bottlenecks_credit | **-1.02** | → | 0.40 | 1.00 | +0.40 | 6 |  |
-| 3 | options_pricing | **-1.48** | ↑ | 0.97 | 1.00 | +0.97 | 2 |  |
-| 5 | defensives | **+1.10** | → | 1.00 | 1.00 | +1.00 | 1 |  |
+| 2 | ai_stack | **+0.91** | ↑ | 0.79 | 1.00 | +0.79 | 2 |  |
+| 2 | ai_bottlenecks_credit | **-0.90** | ↑ | 0.41 | 1.00 | +0.41 | 6 |  |
+| 3 | options_pricing | **-0.43** | ↑ | 0.98 | 1.00 | +0.98 | 2 |  |
+| 5 | defensives | **+1.20** | ↑ | 1.00 | 1.00 | +1.00 | 1 |  |
 
 Rows with no data yet (sources in later phases): ai_vs_non_ai, tech_competitiveness, value_capture_tax, future_tech, valuations, positioning, capital_flows, calendar, policy, crash_signals, portfolio
 
@@ -49,16 +48,16 @@ Distance = how far the value must still move to trigger (negative = past the thr
 | High-yield crisis | credit | inactive | restricted | 5 | restricted |
 | CCC blowout | credit | inactive | restricted | 15 | restricted |
 | Investment-grade drift | credit | inactive | restricted | 1.1 | restricted |
-| Vol inversion | volatility | active | 1.000 | 1 | +0.000 |
-| Bonds stop hedging | rates | inactive | -0.067 | 0.3 | +0.367 |
+| Vol inversion | volatility | inactive | 0.927 | 1 | +0.073 |
+| Bonds stop hedging | rates | inactive | -0.088 | 0.3 | +0.388 |
 | Oil shock | oil | inactive | 91.800 | 110 | +18.200 |
 | Hike priced | rates | unavailable | - | 0.7 | - |
-| Real yield squeeze | rates | active | 2.790 | 2.5 | -0.290 |
-| Long-end break | rates | inactive | 4.940 | 5 | +0.060 |
+| Real yield squeeze | rates | active | 2.780 | 2.5 | -0.280 |
+| Long-end break | rates | inactive | 4.930 | 5 | +0.070 |
 | Bear steepener | rates | inactive | - | - | - |
-| Term premium jump | rates | inactive | 0.041 | 0.5 | +0.459 |
+| Term premium jump | rates | inactive | 0.034 | 0.5 | +0.466 |
 | Capex cut | ai_fundamentals | unavailable | - | 2 | - |
-| Chips lead down | ai_fundamentals | active | -0.145 | -0.15 | +0.005 |
+| Chips lead down | ai_fundamentals | active | -0.144 | -0.15 | +0.006 |
 | Laggards decouple | flows | active | - | - | - |
 | Everything falls | flows | inactive | - | - | - |
 | Liquidity drain | liquidity | inactive | 0.009 | -0.05 | +0.059 |
