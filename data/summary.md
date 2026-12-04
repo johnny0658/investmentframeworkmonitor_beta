@@ -1,4 +1,4 @@
-# Framework monitor, as of 2026-12-03
+# Framework monitor, as of 2026-12-04
 
 > Not investment advice. Priors and likelihood ratios are still the PRD placeholders; indicator weights and directions are first-pass defaults.
 
@@ -29,12 +29,12 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 | Layer | Row | Score | vs 1w | Confidence | Fresh | Agree | Signals | Override |
 | --- | --- | ---: | :---: | ---: | ---: | ---: | ---: | --- |
 | 1 | us_liquidity | **-0.15** | → | 0.48 | 0.85 | +0.56 | 9 |  |
-| 1 | rates_debt | **-0.51** | → | 0.21 | 1.00 | +0.21 | 15 |  |
+| 1 | rates_debt | **-0.47** | → | 0.19 | 1.00 | +0.19 | 15 |  |
 | 1 | global_liquidity_inflation | **+0.23** | → | 0.45 | 1.00 | +0.45 | 11 |  |
-| 2 | ai_stack | **+0.87** | ↑ | 0.80 | 1.00 | +0.80 | 2 |  |
+| 2 | ai_stack | **+0.89** | → | 0.78 | 1.00 | +0.78 | 2 |  |
 | 2 | ai_bottlenecks_credit | **-0.83** | ↑ | 0.42 | 1.00 | +0.42 | 6 |  |
 | 3 | options_pricing | **-0.18** | ↑ | 1.00 | 1.00 | +1.00 | 2 |  |
-| 5 | defensives | **+1.22** | ↑ | 1.00 | 1.00 | +1.00 | 1 |  |
+| 5 | defensives | **+1.22** | → | 1.00 | 1.00 | +1.00 | 1 |  |
 
 Rows with no data yet (sources in later phases): ai_vs_non_ai, tech_competitiveness, value_capture_tax, future_tech, valuations, positioning, capital_flows, calendar, policy, crash_signals, portfolio
 
@@ -57,7 +57,7 @@ Distance = how far the value must still move to trigger (negative = past the thr
 | Bear steepener | rates | inactive | - | - | - |
 | Term premium jump | rates | inactive | 0.034 | 0.5 | +0.466 |
 | Capex cut | ai_fundamentals | unavailable | - | 2 | - |
-| Chips lead down | ai_fundamentals | active | -0.184 | -0.15 | -0.034 |
+| Chips lead down | ai_fundamentals | active | -0.159 | -0.15 | -0.009 |
 | Laggards decouple | flows | active | - | - | - |
 | Everything falls | flows | inactive | - | - | - |
 | Liquidity drain | liquidity | inactive | 0.001 | -0.05 | +0.051 |
