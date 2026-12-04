@@ -1,4 +1,4 @@
-# Framework monitor, as of 2026-12-04
+# Framework monitor, as of 2026-12-03
 
 > Not investment advice. Priors and likelihood ratios are still the PRD placeholders; indicator weights and directions are first-pass defaults.
 
@@ -31,10 +31,10 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 | 1 | us_liquidity | **-0.15** | → | 0.48 | 0.85 | +0.56 | 9 |  |
 | 1 | rates_debt | **-0.47** | → | 0.19 | 1.00 | +0.19 | 15 |  |
 | 1 | global_liquidity_inflation | **+0.23** | → | 0.45 | 1.00 | +0.45 | 11 |  |
-| 2 | ai_stack | **+0.89** | → | 0.78 | 1.00 | +0.78 | 2 |  |
-| 2 | ai_bottlenecks_credit | **-0.83** | ↑ | 0.42 | 1.00 | +0.42 | 6 |  |
+| 2 | ai_stack | **+0.89** | ↑ | 0.78 | 1.00 | +0.78 | 2 |  |
+| 2 | ai_bottlenecks_credit | **-0.80** | ↑ | 0.42 | 1.00 | +0.42 | 6 |  |
 | 3 | options_pricing | **-0.18** | ↑ | 1.00 | 1.00 | +1.00 | 2 |  |
-| 5 | defensives | **+1.22** | → | 1.00 | 1.00 | +1.00 | 1 |  |
+| 5 | defensives | **+1.22** | ↑ | 1.00 | 1.00 | +1.00 | 1 |  |
 
 Rows with no data yet (sources in later phases): ai_vs_non_ai, tech_competitiveness, value_capture_tax, future_tech, valuations, positioning, capital_flows, calendar, policy, crash_signals, portfolio
 
