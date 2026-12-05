@@ -5,7 +5,7 @@
 - Stale: 0 
 - Failing this run: 0 
 - Source alerts (failed 3+ runs in a row): none
-- Values held out of scoring pending confirmation: 4
+- Values held out of scoring pending confirmation: 0
 
 | Indicator | Source | Licence | First | Last | Obs | Age (d) | Stale | Revisions | Held | Fetch |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | ---: | ---: | --- |
@@ -50,9 +50,9 @@
 | `usd_broad` | fred | public | 2006-01-02 | 2026-11-27 | 5240 | 8 |  | 0 |  | ok |
 | `brent` | fred | public | 1987-05-20 | 2026-12-01 | 9142 | 4 |  | 0 |  | ok |
 | `wti` | fred | public | 1986-01-02 | 2026-12-01 | 9556 | 4 |  | 0 |  | ok |
-| `smh` | prices | restricted | 2000-06-05 | 2026-12-04 | 6666 | 1 |  | 0 | 1 | ok |
-| `soxx` | prices | restricted | 2001-07-13 | 2026-12-04 | 6387 | 1 |  | 0 | 1 | ok |
-| `nvda` | prices | restricted | 1999-01-22 | 2026-12-04 | 7011 | 1 |  | 0 | 1 | ok |
+| `smh` | prices | restricted | 2000-06-05 | 2026-12-04 | 6666 | 1 |  | 0 |  | ok |
+| `soxx` | prices | restricted | 2001-07-13 | 2026-12-04 | 6387 | 1 |  | 0 |  | ok |
+| `nvda` | prices | restricted | 1999-01-22 | 2026-12-04 | 7011 | 1 |  | 0 |  | ok |
 | `vrt` | prices | restricted | 2018-07-30 | 2026-12-04 | 2100 | 1 |  | 0 |  | ok |
 | `ceg` | prices | restricted | 2022-02-02 | 2026-12-04 | 1215 | 1 |  | 0 |  | ok |
 | `grid` | prices | restricted | 2009-11-17 | 2026-12-04 | 4288 | 1 |  | 0 |  | ok |
@@ -79,7 +79,7 @@
 | `kweb` | prices | restricted | 2013-08-01 | 2026-12-04 | 3357 | 1 |  | 0 |  | ok |
 | `tchi` | prices | restricted | 2022-02-01 | 2026-12-04 | 1216 | 1 |  | 0 |  | ok |
 | `ewy` | prices | restricted | 2000-05-12 | 2026-12-04 | 6681 | 1 |  | 0 |  | ok |
-| `ewt` | prices | restricted | 2000-06-23 | 2026-12-04 | 6652 | 1 |  | 120 | 1 | ok |
+| `ewt` | prices | restricted | 2000-06-23 | 2026-12-04 | 6652 | 1 |  | 120 |  | ok |
 | `ewj` | prices | restricted | 1996-04-01 | 2026-12-04 | 7720 | 1 |  | 124 |  | ok |
 | `ezu` | prices | restricted | 2001-01-02 | 2026-12-04 | 6520 | 1 |  | 124 |  | ok |
 | `gld` | prices | restricted | 2004-11-18 | 2026-12-04 | 5546 | 1 |  | 126 |  | ok |
