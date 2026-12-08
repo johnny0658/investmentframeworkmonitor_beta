@@ -5,7 +5,7 @@
 - Stale: 1 bank_credit
 - Failing this run: 0 
 - Source alerts (failed 3+ runs in a row): none
-- Values held out of scoring pending confirmation: 1
+- Values held out of scoring pending confirmation: 0
 
 | Indicator | Source | Licence | First | Last | Obs | Age (d) | Stale | Revisions | Held | Fetch |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | ---: | ---: | --- |
@@ -60,10 +60,10 @@
 | `qqq` | prices | restricted | 1999-03-10 | 2026-12-07 | 6980 | 1 |  | 0 |  | ok |
 | `spy` | prices | restricted | 1993-01-29 | 2026-12-07 | 8522 | 1 |  | 0 |  | ok |
 | `rsp` | prices | restricted | 2003-04-30 | 2026-12-07 | 5940 | 1 |  | 0 |  | ok |
-| `hy_oas` | fred | restricted | 2023-11-07 | 2026-12-04 | 807 | 4 |  | 0 |  | ok |
-| `ccc_oas` | fred | restricted | 2023-11-07 | 2026-12-04 | 807 | 4 |  | 0 |  | ok |
-| `bbb_oas` | fred | restricted | 2023-11-07 | 2026-12-04 | 807 | 4 |  | 0 |  | ok |
-| `ig_oas` | fred | restricted | 2023-11-07 | 2026-12-04 | 806 | 4 |  | 0 |  | ok |
+| `hy_oas` | fred | restricted | 2023-11-07 | 2026-12-07 | 808 | 1 |  | 0 |  | ok |
+| `ccc_oas` | fred | restricted | 2023-11-07 | 2026-12-07 | 808 | 1 |  | 0 |  | ok |
+| `bbb_oas` | fred | restricted | 2023-11-07 | 2026-12-07 | 808 | 1 |  | 0 |  | ok |
+| `ig_oas` | fred | restricted | 2023-11-07 | 2026-12-07 | 807 | 1 |  | 0 |  | ok |
 | `sloos_ci` | fred | public | 1990-04-01 | 2026-10-01 | 147 | 68 |  | 0 |  | ok |
 | `hyg` | prices | restricted | 2007-04-11 | 2026-12-07 | 4947 | 1 |  | 0 |  | ok |
 | `jnk` | prices | restricted | 2007-12-04 | 2026-12-07 | 4782 | 1 |  | 0 |  | ok |
@@ -79,7 +79,7 @@
 | `kweb` | prices | restricted | 2013-08-01 | 2026-12-07 | 3358 | 1 |  | 0 |  | ok |
 | `tchi` | prices | restricted | 2022-02-01 | 2026-12-07 | 1217 | 1 |  | 0 |  | ok |
 | `ewy` | prices | restricted | 2000-05-12 | 2026-12-07 | 6682 | 1 |  | 0 |  | ok |
-| `ewt` | prices | restricted | 2000-06-23 | 2026-12-07 | 6653 | 1 |  | 120 | 1 | ok |
+| `ewt` | prices | restricted | 2000-06-23 | 2026-12-07 | 6653 | 1 |  | 120 |  | ok |
 | `ewj` | prices | restricted | 1996-04-01 | 2026-12-07 | 7721 | 1 |  | 124 |  | ok |
 | `ezu` | prices | restricted | 2001-01-02 | 2026-12-07 | 6521 | 1 |  | 124 |  | ok |
 | `gld` | prices | restricted | 2004-11-18 | 2026-12-07 | 5547 | 1 |  | 126 |  | ok |

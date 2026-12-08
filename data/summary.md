@@ -1,4 +1,4 @@
-# Framework monitor, as of 2026-12-08
+# Framework monitor, as of 2026-12-07
 
 > Not investment advice. Priors and likelihood ratios are still the PRD placeholders; indicator weights and directions are first-pass defaults.
 
@@ -29,11 +29,11 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 
 | Layer | Row | Score | vs 1w | Confidence | Fresh | Agree | Signals | Override |
 | --- | --- | ---: | :---: | ---: | ---: | ---: | ---: | --- |
-| 1 | us_liquidity | **-0.10** | → | 0.46 | 0.85 | +0.54 | 9 |  |
+| 1 | us_liquidity | **-0.10** | → | 0.54 | 1.00 | +0.54 | 9 |  |
 | 1 | rates_debt | **-0.47** | → | 0.21 | 1.00 | +0.21 | 15 |  |
 | 1 | global_liquidity_inflation | **+0.21** | → | 0.44 | 1.00 | +0.44 | 11 |  |
 | 2 | ai_stack | **+0.47** | ↓ | 0.69 | 1.00 | +0.69 | 2 |  |
-| 2 | ai_bottlenecks_credit | **-0.90** | → | 0.42 | 1.00 | +0.42 | 6 |  |
+| 2 | ai_bottlenecks_credit | **-1.06** | → | 0.39 | 1.00 | +0.39 | 6 |  |
 | 3 | options_pricing | **-0.94** | ↑ | 0.99 | 1.00 | +0.99 | 2 |  |
 | 5 | defensives | **+1.39** | ↑ | 1.00 | 1.00 | +1.00 | 1 |  |
 
