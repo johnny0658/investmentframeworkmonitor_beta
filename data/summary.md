@@ -1,4 +1,4 @@
-# Framework monitor, as of 2026-12-09
+# Framework monitor, as of 2026-12-08
 
 > Not investment advice. Priors and likelihood ratios are still the PRD placeholders; indicator weights and directions are first-pass defaults.
 
@@ -6,10 +6,10 @@
 
 | Scenario | Now | 1 week ago | 4 weeks ago | Confirmed prior | LR multiplier |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| base: Base | **15.0%** | 16.0% | 15.1% | 45.0% | 0.38 |
-| A: Orderly AI de-rating | **61.9%** | 62.7% | 55.1% | 25.0% | 6.40 |
-| B: AI capex bust | **10.6%** | 10.7% | 10.5% | 12.0% | 1.92 |
-| C: AI credit event | **4.8%** | 4.8% | 5.1% | 8.0% | 1.12 |
+| base: Base | **15.0%** | 12.3% | 15.1% | 45.0% | 0.38 |
+| A: Orderly AI de-rating | **61.9%** | 64.2% | 55.1% | 25.0% | 6.40 |
+| B: AI capex bust | **10.6%** | 10.9% | 10.5% | 12.0% | 1.92 |
+| C: AI credit event | **4.8%** | 6.7% | 5.1% | 8.0% | 1.12 |
 | D: Stagflation | **7.7%** | 5.8% | 14.2% | 10.0% | 1.60 |
 
 ## Regime
@@ -33,9 +33,9 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 | 1 | rates_debt | **-0.48** | → | 0.21 | 1.00 | +0.21 | 15 |  |
 | 1 | global_liquidity_inflation | **+0.21** | → | 0.44 | 1.00 | +0.44 | 11 |  |
 | 2 | ai_stack | **+0.48** | ↓ | 0.72 | 1.00 | +0.72 | 2 |  |
-| 2 | ai_bottlenecks_credit | **-1.06** | → | 0.39 | 1.00 | +0.39 | 6 |  |
-| 3 | options_pricing | **-1.22** | ↓ | 0.98 | 1.00 | +0.98 | 2 |  |
-| 5 | defensives | **+1.40** | → | 1.00 | 1.00 | +1.00 | 1 |  |
+| 2 | ai_bottlenecks_credit | **-1.00** | → | 0.40 | 1.00 | +0.40 | 6 |  |
+| 3 | options_pricing | **-1.22** | ↑ | 0.98 | 1.00 | +0.98 | 2 |  |
+| 5 | defensives | **+1.40** | ↑ | 1.00 | 1.00 | +1.00 | 1 |  |
 
 Rows with no data yet (sources in later phases): ai_vs_non_ai, tech_competitiveness, value_capture_tax, future_tech, valuations, positioning, capital_flows, calendar, policy, crash_signals, portfolio
 
