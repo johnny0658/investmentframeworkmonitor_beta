@@ -32,10 +32,10 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 | 1 | us_liquidity | **+0.11** | → | 0.58 | 0.85 | +0.68 | 9 |  |
 | 1 | rates_debt | **-0.45** | → | 0.21 | 1.00 | +0.21 | 15 |  |
 | 1 | global_liquidity_inflation | **+0.13** | → | 0.48 | 1.00 | +0.48 | 11 |  |
-| 2 | ai_stack | **+0.63** | → | 0.70 | 1.00 | +0.70 | 2 |  |
-| 2 | ai_bottlenecks_credit | **-1.06** | ↓ | 0.41 | 1.00 | +0.41 | 6 |  |
+| 2 | ai_stack | **+0.50** | → | 0.70 | 1.00 | +0.70 | 2 |  |
+| 2 | ai_bottlenecks_credit | **-1.16** | ↓ | 0.39 | 1.00 | +0.39 | 6 |  |
 | 3 | options_pricing | **-0.65** | ↓ | 0.98 | 1.00 | +0.98 | 2 |  |
-| 5 | defensives | **+1.37** | → | 1.00 | 1.00 | +1.00 | 1 |  |
+| 5 | defensives | **+1.49** | → | 1.00 | 1.00 | +1.00 | 1 |  |
 
 Rows with no data yet (sources in later phases): ai_vs_non_ai, tech_competitiveness, value_capture_tax, future_tech, valuations, positioning, capital_flows, calendar, policy, crash_signals, portfolio
 
@@ -50,7 +50,7 @@ Distance = how far the value must still move to trigger (negative = past the thr
 | CCC blowout | credit | inactive | restricted | 15 | restricted |
 | Investment-grade drift | credit | inactive | restricted | 1.1 | restricted |
 | Vol inversion | volatility | inactive | 0.939 | 1 | +0.061 |
-| Bonds stop hedging | rates | inactive | -0.128 | 0.3 | +0.428 |
+| Bonds stop hedging | rates | inactive | -0.151 | 0.3 | +0.451 |
 | Oil shock | oil | inactive | 101.360 | 110 | +8.640 |
 | Hike priced | rates | unavailable | - | 0.7 | - |
 | Real yield squeeze | rates | active | 2.810 | 2.5 | -0.310 |
@@ -58,7 +58,7 @@ Distance = how far the value must still move to trigger (negative = past the thr
 | Bear steepener | rates | inactive | - | - | - |
 | Term premium jump | rates | inactive | 0.006 | 0.5 | +0.494 |
 | Capex cut | ai_fundamentals | unavailable | - | 2 | - |
-| Chips lead down | ai_fundamentals | active | -0.162 | -0.15 | -0.012 |
+| Chips lead down | ai_fundamentals | active | -0.190 | -0.15 | -0.040 |
 | Laggards decouple | flows | active | - | - | - |
 | Everything falls | flows | inactive | - | - | - |
 | Liquidity drain | liquidity | inactive | 0.003 | -0.05 | +0.053 |
