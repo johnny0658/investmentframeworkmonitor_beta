@@ -32,7 +32,7 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 | 1 | rates_debt | **-0.44** | → | 0.23 | 1.00 | +0.23 | 15 |  |
 | 1 | global_liquidity_inflation | **+0.12** | → | 0.47 | 1.00 | +0.47 | 11 |  |
 | 2 | ai_stack | **+0.61** | → | 0.73 | 1.00 | +0.73 | 2 |  |
-| 2 | ai_bottlenecks_credit | **-1.23** | → | 0.38 | 1.00 | +0.38 | 6 |  |
+| 2 | ai_bottlenecks_credit | **-1.29** | ↓ | 0.37 | 1.00 | +0.37 | 6 |  |
 | 3 | options_pricing | **-1.37** | → | 0.92 | 1.00 | +0.92 | 2 |  |
 | 5 | defensives | **+1.64** | → | 1.00 | 1.00 | +1.00 | 1 |  |
 
