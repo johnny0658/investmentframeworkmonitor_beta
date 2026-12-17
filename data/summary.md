@@ -31,8 +31,8 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 | 1 | us_liquidity | **+0.05** | → | 0.46 | 0.75 | +0.62 | 9 |  |
 | 1 | rates_debt | **-0.41** | → | 0.26 | 1.00 | +0.26 | 15 |  |
 | 1 | global_liquidity_inflation | **+0.18** | → | 0.43 | 0.85 | +0.50 | 11 |  |
-| 2 | ai_stack | **+0.69** | → | 0.86 | 1.00 | +0.86 | 2 |  |
-| 2 | ai_bottlenecks_credit | **-1.35** | ↓ | 0.34 | 1.00 | +0.34 | 6 |  |
+| 2 | ai_stack | **+0.86** | ↑ | 0.79 | 1.00 | +0.79 | 2 |  |
+| 2 | ai_bottlenecks_credit | **-1.36** | ↓ | 0.33 | 1.00 | +0.33 | 6 |  |
 | 3 | options_pricing | **-1.44** | → | 0.89 | 1.00 | +0.89 | 2 |  |
 | 5 | defensives | **+1.81** | ↑ | 1.00 | 1.00 | +1.00 | 1 |  |
 
@@ -57,7 +57,7 @@ Distance = how far the value must still move to trigger (negative = past the thr
 | Bear steepener | rates | inactive | - | - | - |
 | Term premium jump | rates | inactive | -0.101 | 0.5 | +0.601 |
 | Capex cut | ai_fundamentals | unavailable | - | 2 | - |
-| Chips lead down | ai_fundamentals | active | -0.251 | -0.15 | -0.101 |
+| Chips lead down | ai_fundamentals | active | -0.209 | -0.15 | -0.059 |
 | Laggards decouple | flows | active | - | - | - |
 | Everything falls | flows | inactive | - | - | - |
 | Liquidity drain | liquidity | inactive | 0.003 | -0.05 | +0.053 |

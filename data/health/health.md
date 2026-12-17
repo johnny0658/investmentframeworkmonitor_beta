@@ -5,7 +5,7 @@
 - Stale: 3 bank_credit, core_pce, m2
 - Failing this run: 0 
 - Source alerts (failed 3+ runs in a row): none
-- Values held out of scoring pending confirmation: 3
+- Values held out of scoring pending confirmation: 0
 
 | Indicator | Source | Licence | First | Last | Obs | Age (d) | Stale | Revisions | Held | Fetch |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | ---: | ---: | --- |
@@ -50,8 +50,8 @@
 | `usd_broad` | fred | public | 2006-01-02 | 2026-12-11 | 5250 | 6 |  | 0 |  | ok |
 | `brent` | fred | public | 1987-05-20 | 2026-12-15 | 9152 | 2 |  | 0 |  | ok |
 | `wti` | fred | public | 1986-01-02 | 2026-12-15 | 9566 | 2 |  | 0 |  | ok |
-| `smh` | prices | restricted | 2000-06-05 | 2026-12-16 | 6674 | 1 |  | 0 | 1 | ok |
-| `soxx` | prices | restricted | 2001-07-13 | 2026-12-16 | 6395 | 1 |  | 0 | 1 | ok |
+| `smh` | prices | restricted | 2000-06-05 | 2026-12-16 | 6674 | 1 |  | 0 |  | ok |
+| `soxx` | prices | restricted | 2001-07-13 | 2026-12-16 | 6395 | 1 |  | 0 |  | ok |
 | `nvda` | prices | restricted | 1999-01-22 | 2026-12-16 | 7019 | 1 |  | 0 |  | ok |
 | `vrt` | prices | restricted | 2018-07-30 | 2026-12-16 | 2108 | 1 |  | 0 |  | ok |
 | `ceg` | prices | restricted | 2022-02-02 | 2026-12-16 | 1223 | 1 |  | 0 |  | ok |
@@ -60,10 +60,10 @@
 | `qqq` | prices | restricted | 1999-03-10 | 2026-12-16 | 6987 | 1 |  | 0 |  | ok |
 | `spy` | prices | restricted | 1993-01-29 | 2026-12-16 | 8529 | 1 |  | 0 |  | ok |
 | `rsp` | prices | restricted | 2003-04-30 | 2026-12-16 | 5947 | 1 |  | 0 |  | ok |
-| `hy_oas` | fred | restricted | 2023-11-07 | 2026-12-15 | 814 | 2 |  | 0 |  | ok |
-| `ccc_oas` | fred | restricted | 2023-11-07 | 2026-12-15 | 814 | 2 |  | 0 |  | ok |
-| `bbb_oas` | fred | restricted | 2023-11-07 | 2026-12-15 | 814 | 2 |  | 0 |  | ok |
-| `ig_oas` | fred | restricted | 2023-11-07 | 2026-12-15 | 813 | 2 |  | 0 |  | ok |
+| `hy_oas` | fred | restricted | 2023-11-07 | 2026-12-16 | 815 | 1 |  | 0 |  | ok |
+| `ccc_oas` | fred | restricted | 2023-11-07 | 2026-12-16 | 815 | 1 |  | 0 |  | ok |
+| `bbb_oas` | fred | restricted | 2023-11-07 | 2026-12-16 | 815 | 1 |  | 0 |  | ok |
+| `ig_oas` | fred | restricted | 2023-11-07 | 2026-12-16 | 814 | 1 |  | 0 |  | ok |
 | `sloos_ci` | fred | public | 1990-04-01 | 2026-10-01 | 147 | 77 |  | 0 |  | ok |
 | `hyg` | prices | restricted | 2007-04-11 | 2026-12-16 | 4954 | 1 |  | 0 |  | ok |
 | `jnk` | prices | restricted | 2007-12-04 | 2026-12-16 | 4789 | 1 |  | 0 |  | ok |
@@ -79,7 +79,7 @@
 | `kweb` | prices | restricted | 2013-08-01 | 2026-12-16 | 3365 | 1 |  | 0 |  | ok |
 | `tchi` | prices | restricted | 2022-02-01 | 2026-12-16 | 1224 | 1 |  | 0 |  | ok |
 | `ewy` | prices | restricted | 2000-05-12 | 2026-12-16 | 6689 | 1 |  | 0 |  | ok |
-| `ewt` | prices | restricted | 2000-06-23 | 2026-12-16 | 6660 | 1 |  | 120 | 1 | ok |
+| `ewt` | prices | restricted | 2000-06-23 | 2026-12-16 | 6660 | 1 |  | 120 |  | ok |
 | `ewj` | prices | restricted | 1996-04-01 | 2026-12-16 | 7728 | 1 |  | 124 |  | ok |
 | `ezu` | prices | restricted | 2001-01-02 | 2026-12-16 | 6528 | 1 |  | 124 |  | ok |
 | `gld` | prices | restricted | 2004-11-18 | 2026-12-16 | 5554 | 1 |  | 126 |  | ok |
