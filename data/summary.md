@@ -1,4 +1,4 @@
-# Framework monitor, as of 2026-12-16
+# Framework monitor, as of 2026-12-17
 
 > Not investment advice. Priors and likelihood ratios are still the PRD placeholders; indicator weights and directions are first-pass defaults.
 
@@ -14,7 +14,7 @@
 
 ## Regime
 
-Classifier: **reflation** (growth up: wei 3.13 vs 6m avg 3.00; core PCE 3m annualised 3.63% vs 12m 3.26% → inflation up)
+Classifier: **stagflation** (growth down: wei 2.60 vs 6m avg 2.99; core PCE 3m annualised 3.63% vs 12m 3.26% → inflation up)
 
 My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflation 25.0%, deflationary_bust 25.0%
 
@@ -28,13 +28,13 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 
 | Layer | Row | Score | vs 1w | Confidence | Fresh | Agree | Signals | Override |
 | --- | --- | ---: | :---: | ---: | ---: | ---: | ---: | --- |
-| 1 | us_liquidity | **+0.05** | → | 0.46 | 0.75 | +0.62 | 9 |  |
-| 1 | rates_debt | **-0.41** | → | 0.26 | 1.00 | +0.26 | 15 |  |
-| 1 | global_liquidity_inflation | **+0.18** | → | 0.43 | 0.85 | +0.50 | 11 |  |
-| 2 | ai_stack | **+0.86** | ↑ | 0.79 | 1.00 | +0.79 | 2 |  |
-| 2 | ai_bottlenecks_credit | **-1.36** | ↓ | 0.33 | 1.00 | +0.33 | 6 |  |
-| 3 | options_pricing | **-1.44** | → | 0.89 | 1.00 | +0.89 | 2 |  |
-| 5 | defensives | **+1.81** | ↑ | 1.00 | 1.00 | +1.00 | 1 |  |
+| 1 | us_liquidity | **+0.04** | → | 0.47 | 0.75 | +0.63 | 9 |  |
+| 1 | rates_debt | **-0.49** | → | 0.26 | 1.00 | +0.26 | 15 |  |
+| 1 | global_liquidity_inflation | **+0.02** | → | 0.46 | 0.85 | +0.54 | 11 |  |
+| 2 | ai_stack | **+0.73** | → | 0.69 | 1.00 | +0.69 | 2 |  |
+| 2 | ai_bottlenecks_credit | **-1.35** | ↓ | 0.33 | 1.00 | +0.33 | 6 |  |
+| 3 | options_pricing | **-1.18** | ↓ | 0.93 | 1.00 | +0.93 | 2 |  |
+| 5 | defensives | **+2.00** | ↑ | 1.00 | 1.00 | +1.00 | 1 |  |
 
 Rows with no data yet (sources in later phases): ai_vs_non_ai, tech_competitiveness, value_capture_tax, future_tech, valuations, positioning, capital_flows, calendar, policy, crash_signals, portfolio
 
@@ -48,16 +48,16 @@ Distance = how far the value must still move to trigger (negative = past the thr
 | High-yield crisis | credit | inactive | restricted | 5 | restricted |
 | CCC blowout | credit | inactive | restricted | 15 | restricted |
 | Investment-grade drift | credit | inactive | restricted | 1.1 | restricted |
-| Vol inversion | volatility | inactive | 0.983 | 1 | +0.017 |
-| Bonds stop hedging | rates | inactive | -0.219 | 0.3 | +0.519 |
+| Vol inversion | volatility | inactive | 0.970 | 1 | +0.030 |
+| Bonds stop hedging | rates | inactive | -0.265 | 0.3 | +0.565 |
 | Oil shock | oil | inactive | 83.330 | 110 | +26.670 |
 | Hike priced | rates | unavailable | - | 0.7 | - |
-| Real yield squeeze | rates | active | 2.770 | 2.5 | -0.270 |
-| Long-end break | rates | inactive | 4.840 | 5 | +0.160 |
+| Real yield squeeze | rates | active | 2.810 | 2.5 | -0.310 |
+| Long-end break | rates | inactive | 4.900 | 5 | +0.100 |
 | Bear steepener | rates | inactive | - | - | - |
 | Term premium jump | rates | inactive | -0.101 | 0.5 | +0.601 |
 | Capex cut | ai_fundamentals | unavailable | - | 2 | - |
 | Chips lead down | ai_fundamentals | active | -0.209 | -0.15 | -0.059 |
 | Laggards decouple | flows | active | - | - | - |
 | Everything falls | flows | inactive | - | - | - |
-| Liquidity drain | liquidity | inactive | 0.003 | -0.05 | +0.053 |
+| Liquidity drain | liquidity | inactive | 0.004 | -0.05 | +0.054 |
