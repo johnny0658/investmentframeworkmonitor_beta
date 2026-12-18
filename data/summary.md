@@ -31,8 +31,8 @@ My regime probabilities (6 months): goldilocks 25.0%, reflation 25.0%, stagflati
 | 1 | us_liquidity | **+0.04** | → | 0.47 | 0.75 | +0.63 | 9 |  |
 | 1 | rates_debt | **-0.49** | → | 0.26 | 1.00 | +0.26 | 15 |  |
 | 1 | global_liquidity_inflation | **+0.02** | → | 0.46 | 0.85 | +0.54 | 11 |  |
-| 2 | ai_stack | **+0.73** | → | 0.69 | 1.00 | +0.69 | 2 |  |
-| 2 | ai_bottlenecks_credit | **-1.35** | ↓ | 0.33 | 1.00 | +0.33 | 6 |  |
+| 2 | ai_stack | **+1.06** | ↑ | 0.87 | 1.00 | +0.87 | 2 |  |
+| 2 | ai_bottlenecks_credit | **-1.23** | → | 0.36 | 1.00 | +0.36 | 6 |  |
 | 3 | options_pricing | **-1.18** | ↓ | 0.93 | 1.00 | +0.93 | 2 |  |
 | 5 | defensives | **+2.00** | ↑ | 1.00 | 1.00 | +1.00 | 1 |  |
 
@@ -49,7 +49,7 @@ Distance = how far the value must still move to trigger (negative = past the thr
 | CCC blowout | credit | inactive | restricted | 15 | restricted |
 | Investment-grade drift | credit | inactive | restricted | 1.1 | restricted |
 | Vol inversion | volatility | inactive | 0.970 | 1 | +0.030 |
-| Bonds stop hedging | rates | inactive | -0.265 | 0.3 | +0.565 |
+| Bonds stop hedging | rates | inactive | -0.302 | 0.3 | +0.602 |
 | Oil shock | oil | inactive | 83.330 | 110 | +26.670 |
 | Hike priced | rates | unavailable | - | 0.7 | - |
 | Real yield squeeze | rates | active | 2.810 | 2.5 | -0.310 |
@@ -57,7 +57,7 @@ Distance = how far the value must still move to trigger (negative = past the thr
 | Bear steepener | rates | inactive | - | - | - |
 | Term premium jump | rates | inactive | -0.101 | 0.5 | +0.601 |
 | Capex cut | ai_fundamentals | unavailable | - | 2 | - |
-| Chips lead down | ai_fundamentals | active | -0.209 | -0.15 | -0.059 |
+| Chips lead down | ai_fundamentals | active | -0.169 | -0.15 | -0.019 |
 | Laggards decouple | flows | active | - | - | - |
 | Everything falls | flows | inactive | - | - | - |
 | Liquidity drain | liquidity | inactive | 0.004 | -0.05 | +0.054 |
