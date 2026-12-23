@@ -5,7 +5,7 @@
 - Stale: 4 auction_btc_10y, auction_btc_30y, bank_credit, core_pce
 - Failing this run: 0 
 - Source alerts (failed 3+ runs in a row): none
-- Values held out of scoring pending confirmation: 1
+- Values held out of scoring pending confirmation: 0
 
 | Indicator | Source | Licence | First | Last | Obs | Age (d) | Stale | Revisions | Held | Fetch |
 | --- | --- | --- | --- | --- | ---: | ---: | --- | ---: | ---: | --- |
@@ -50,7 +50,7 @@
 | `usd_broad` | fred | public | 2006-01-02 | 2026-12-18 | 5255 | 5 |  | 0 |  | ok |
 | `brent` | fred | public | 1987-05-20 | 2026-12-15 | 9152 | 8 |  | 0 |  | ok |
 | `wti` | fred | public | 1986-01-02 | 2026-12-15 | 9566 | 8 |  | 0 |  | ok |
-| `smh` | prices | restricted | 2000-06-05 | 2026-12-22 | 6678 | 1 |  | 0 | 1 | ok |
+| `smh` | prices | restricted | 2000-06-05 | 2026-12-22 | 6678 | 1 |  | 0 |  | ok |
 | `soxx` | prices | restricted | 2001-07-13 | 2026-12-22 | 6399 | 1 |  | 0 |  | ok |
 | `nvda` | prices | restricted | 1999-01-22 | 2026-12-22 | 7023 | 1 |  | 0 |  | ok |
 | `vrt` | prices | restricted | 2018-07-30 | 2026-12-22 | 2112 | 1 |  | 0 |  | ok |
@@ -60,10 +60,10 @@
 | `qqq` | prices | restricted | 1999-03-10 | 2026-12-22 | 6991 | 1 |  | 0 |  | ok |
 | `spy` | prices | restricted | 1993-01-29 | 2026-12-22 | 8533 | 1 |  | 0 |  | ok |
 | `rsp` | prices | restricted | 2003-04-30 | 2026-12-22 | 5951 | 1 |  | 0 |  | ok |
-| `hy_oas` | fred | restricted | 2023-11-07 | 2026-12-21 | 818 | 2 |  | 0 |  | ok |
-| `ccc_oas` | fred | restricted | 2023-11-07 | 2026-12-21 | 818 | 2 |  | 0 |  | ok |
-| `bbb_oas` | fred | restricted | 2023-11-07 | 2026-12-21 | 818 | 2 |  | 0 |  | ok |
-| `ig_oas` | fred | restricted | 2023-11-07 | 2026-12-21 | 817 | 2 |  | 0 |  | ok |
+| `hy_oas` | fred | restricted | 2023-11-07 | 2026-12-22 | 819 | 1 |  | 0 |  | ok |
+| `ccc_oas` | fred | restricted | 2023-11-07 | 2026-12-22 | 819 | 1 |  | 0 |  | ok |
+| `bbb_oas` | fred | restricted | 2023-11-07 | 2026-12-22 | 819 | 1 |  | 0 |  | ok |
+| `ig_oas` | fred | restricted | 2023-11-07 | 2026-12-22 | 818 | 1 |  | 0 |  | ok |
 | `sloos_ci` | fred | public | 1990-04-01 | 2026-10-01 | 147 | 83 |  | 0 |  | ok |
 | `hyg` | prices | restricted | 2007-04-11 | 2026-12-22 | 4958 | 1 |  | 0 |  | ok |
 | `jnk` | prices | restricted | 2007-12-04 | 2026-12-22 | 4793 | 1 |  | 0 |  | ok |
