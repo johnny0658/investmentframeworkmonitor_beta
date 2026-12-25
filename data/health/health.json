@@ -1335,7 +1335,7 @@
       "revisions": 0,
       "held_values": 0,
       "last_fetch_status": "ok",
-      "last_fetch_at": "2026-12-25T02:42:12",
+      "last_fetch_at": "2026-12-25T19:14:16",
       "last_fetch_message": null,
       "consecutive_failures": 0,
       "source_alert": false
@@ -1357,7 +1357,7 @@
       "revisions": 0,
       "held_values": 0,
       "last_fetch_status": "ok",
-      "last_fetch_at": "2026-12-25T02:42:13",
+      "last_fetch_at": "2026-12-25T19:14:16",
       "last_fetch_message": null,
       "consecutive_failures": 0,
       "source_alert": false
@@ -1379,7 +1379,7 @@
       "revisions": 0,
       "held_values": 0,
       "last_fetch_status": "ok",
-      "last_fetch_at": "2026-12-25T02:42:13",
+      "last_fetch_at": "2026-12-25T19:14:17",
       "last_fetch_message": null,
       "consecutive_failures": 0,
       "source_alert": false
@@ -1401,7 +1401,7 @@
       "revisions": 0,
       "held_values": 0,
       "last_fetch_status": "ok",
-      "last_fetch_at": "2026-12-25T02:42:13",
+      "last_fetch_at": "2026-12-25T19:14:17",
       "last_fetch_message": null,
       "consecutive_failures": 0,
       "source_alert": false
