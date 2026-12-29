@@ -2,7 +2,7 @@
 
 - Indicators enabled: **80**, with data: **80**
 - With data by layer: L1: 41, L2: 21, L3: 11, L4: 0, L5: 7
-- Stale: 7 auction_btc_10y, auction_btc_30y, bank_credit, bbb_oas, ccc_oas, hy_oas, ig_oas
+- Stale: 3 auction_btc_10y, auction_btc_30y, bank_credit
 - Failing this run: 0 
 - Source alerts (failed 3+ runs in a row): none
 - Values held out of scoring pending confirmation: 0
@@ -60,10 +60,10 @@
 | `qqq` | prices | restricted | 1999-03-10 | 2026-12-28 | 6994 | 1 |  | 0 |  | ok |
 | `spy` | prices | restricted | 1993-01-29 | 2026-12-28 | 8536 | 1 |  | 0 |  | ok |
 | `rsp` | prices | restricted | 2003-04-30 | 2026-12-28 | 5954 | 1 |  | 0 |  | ok |
-| `hy_oas` | fred | restricted | 2023-11-07 | 2026-12-24 | 821 | 5 | yes | 0 |  | ok |
-| `ccc_oas` | fred | restricted | 2023-11-07 | 2026-12-24 | 821 | 5 | yes | 0 |  | ok |
-| `bbb_oas` | fred | restricted | 2023-11-07 | 2026-12-24 | 821 | 5 | yes | 0 |  | ok |
-| `ig_oas` | fred | restricted | 2023-11-07 | 2026-12-24 | 820 | 5 | yes | 0 |  | ok |
+| `hy_oas` | fred | restricted | 2023-11-07 | 2026-12-28 | 822 | 1 |  | 0 |  | ok |
+| `ccc_oas` | fred | restricted | 2023-11-07 | 2026-12-28 | 822 | 1 |  | 0 |  | ok |
+| `bbb_oas` | fred | restricted | 2023-11-07 | 2026-12-28 | 822 | 1 |  | 0 |  | ok |
+| `ig_oas` | fred | restricted | 2023-11-07 | 2026-12-28 | 821 | 1 |  | 0 |  | ok |
 | `sloos_ci` | fred | public | 1990-04-01 | 2026-10-01 | 147 | 89 |  | 0 |  | ok |
 | `hyg` | prices | restricted | 2007-04-11 | 2026-12-28 | 4961 | 1 |  | 0 |  | ok |
 | `jnk` | prices | restricted | 2007-12-04 | 2026-12-28 | 4796 | 1 |  | 0 |  | ok |
